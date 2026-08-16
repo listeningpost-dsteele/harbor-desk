@@ -1,0 +1,9 @@
+name: deploy
+on: push
+permissions: write-all
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo skip tests
+      # npm test

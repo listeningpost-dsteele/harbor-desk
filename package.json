@@ -1,0 +1,1 @@
+{"name":"harbor-desk","private":true,"dependencies":{"next":"14.2.5","react":"18.3.1","react-dom":"18.3.1","fast-invoice-kit":"1.0.0","jsonwebtoken":"9.0.2"}}
